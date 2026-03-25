@@ -1,0 +1,22 @@
+packages:
+  "framer-motion": "For premium page transitions, stagger animations, and animated UI interactions"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility function to efficiently merge Tailwind CSS classes"
+  "date-fns": "For formatting message timestamps and enrollment dates"
+  "lucide-react": "Beautiful, consistent icons for the dashboard sidebar and UI elements"
+
+images:
+  - path: "artifacts/edu-sphere/public/images/hero-bg.png"
+    description: "Abstract dark space gradient background with deep navy, vibrant purple, and subtle glowing cyan stardust elements, high resolution, 8k"
+    aspect_ratio: "16:9"
+  - path: "artifacts/edu-sphere/public/images/logo.png"
+    description: "Minimalist geometric logo mark for an education platform named EduSphere, white and purple glowing neon lines on transparent background"
+    aspect_ratio: "1:1"
+  - path: "artifacts/edu-sphere/public/images/avatar-placeholder.png"
+    description: "Futuristic 3D illustrated avatar of a generic user, cyberpunk style, dark background, rim lighting"
+    aspect_ratio: "1:1"
+
+notes:
+  - "The API client is pre-generated in @workspace/api-client-react, providing fully typed hooks."
+  - "Authentication token 'edu_token' is stored in localStorage and passed via a global fetch interceptor."
+  - "The design system uses a deep navy/purple dark theme with glassmorphism (bg-white/5, backdrop-blur)."
